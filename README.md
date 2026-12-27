@@ -5,7 +5,7 @@ Final-year IT student at Universiti Utara Malaysia (UUM). I build full-stack web
 * 💼 Open to **junior AI, automation and full-stack roles from March 2027**
 * 🔭 Currently working on **[llm-circular-uum](https://github.com/sabba-san/llm-circular-uum)** and **[CoPED-PULSE](https://github.com/sabba-san/CoPED-PULSE)**
 * 🛠️ **Python (FastAPI, Flask), PHP (Laravel), TypeScript, JavaScript (React), PostgreSQL / SQLite, Babylon.js, Groq / Llama**
-* 📥 <abbasabudzarr@gmail.com> · [sabba-san.github.io](https://sabba-san.github.io) · [LinkedIn](https://www.linkedin.com/in/abbas-abu-dzarr/) · [X](https://x.com/Sabba_sn)
+* 📥 <abbasabudzarr@gmail.com> · [sabba-san.github.io](https://sabba-san.github.io) · [LinkedIn](https://www.linkedin.com/in/abbas-abu-dzarr/) · [X](https://x.com/Sabba_sn) · [Instagram (photography)](https://www.instagram.com/photosbysabba/)
 
 #### Things I've built
 
